@@ -12,7 +12,8 @@ public class AdditionTest {
         WebDriverManager.chromedriver().setup();
         WebDriver driver = new ChromeDriver();
 
-        driver.get("file:///M:/exp5-Helloworld-webapp/src/main/webapp/addition.html");
+        //driver.get("file:///M:/exp5-Helloworld-webapp/src/main/webapp/addition.html");
+        driver.get("http://localhost/addition/");
 
         driver.findElement(By.id("num1")).sendKeys("5");
         driver.findElement(By.id("num2")).sendKeys("7");
